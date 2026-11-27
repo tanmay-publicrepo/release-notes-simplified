@@ -12,7 +12,7 @@ function getLoadingHtml(language) {
         <style>
           body {
             font-family: sans-serif;
-            padding: 1rem;
+            padding: 1.2rem;
           }
 
           h2, .meta {
