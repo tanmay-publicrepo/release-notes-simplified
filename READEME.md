@@ -4,7 +4,7 @@ A VS Code extension that shows the latest Java (JDK) release notes in plain Engl
 
 Oracle's release notes are long and written in spec language. This project scrapes them once a day, has an LLM rewrite them into a short summary (what's new, what's deprecated, how to upgrade), stores the result in PostgreSQL, and serves it to the extension through a small REST API.
 
----
+----
 
 ## How it works
 
